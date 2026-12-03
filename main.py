@@ -1,3 +1,4 @@
+# The forecast is a loop: the coin leaves on Monday and returns richer on Saturday.
 from pathlib import Path
 import os
 
